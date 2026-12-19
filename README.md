@@ -2,6 +2,11 @@
 license: apache-2.0
 language:
   - en
+configs:
+  - config_name: default
+    data_files:
+      - split: train
+        path: "dataset/*.jsonl"
 ---
 
 # LargeTurn-EN-Programming
