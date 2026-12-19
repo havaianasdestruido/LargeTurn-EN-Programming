@@ -6,7 +6,7 @@ configs:
   - config_name: default
     data_files:
       - split: train
-        path: "dataset/*.jsonl"
+        path: "dataset/train.jsonl"
 ---
 
 # LargeTurn-EN-Programming
