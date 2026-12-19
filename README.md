@@ -1,5 +1,13 @@
+---
+license: apache-2.0
+language:
+  - en
+---
+
 # LargeTurn-EN-Programming
 AI Synthetic Dataset
+
+- **Hugging Face Mirror:** https://huggingface.co/datasets/PatoFlamejanteTV/LargeTurn-EN-Programming
 
 ## Analysis Scripts
 
