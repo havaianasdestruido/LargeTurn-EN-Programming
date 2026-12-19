@@ -1,0 +1,11 @@
+Dataset Validation Report
+=========================
+Files checked:      5
+Conversations:      52
+Total messages:     562
+User turns:         281
+Assistant turns:    281
+Thinking steps:     565
+Issues found:       0
+
+Status: PASS — all records passed schema and integrity checks.
